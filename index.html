@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2b211f">
+<meta name="description" content="Anu Fashion Studio — original fashion ideas, custom designs and a personal design gallery.">
+<title>𝓐𝓷𝓾 | Fashion Studio</title>
+<style>
+:root{--ink:#302320;--brown:#62473e;--muted:#8d766d;--cream:#faf5f0;--paper:#fffdfa;--rose:#ead8cf;--line:#eadfd8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 24px}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#faf5f0ed;position:sticky;top:0;z-index:4;backdrop-filter:blur(10px)}
+.logo{font-family:"Brush Script MT","Segoe Script",cursive;font-size:37px;color:var(--brown)}
+nav{display:flex;gap:28px;font-size:12px;color:#6e5a52}nav a:hover{color:#a67d69}
+.menu{display:none;background:none;border:0;font-size:23px;color:var(--brown)}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:570px;align-items:center;gap:50px;padding-top:50px;padding-bottom:55px}
+.kicker{letter-spacing:3px;font-size:10px;color:#a17b69;font-weight:bold}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(48px,6vw,76px);line-height:1.03;margin:18px 0;color:#3c2b27}
+h1 em{font-family:"Brush Script MT","Segoe Script",cursive;color:#987566;font-weight:400}
+.lead{font-size:15px;line-height:1.8;color:#806d64;max-width:440px}
+.btn{display:inline-block;background:#62473e;color:white;padding:14px 22px;border-radius:3px;font-size:11px;letter-spacing:1.2px;margin-top:18px}
+.btn.light{background:transparent;border:1px solid #a58b7e;color:#62473e;margin-left:8px}
+.hero-art{height:465px;border-radius:3px;background:linear-gradient(145deg,#ead9d0,#c7a99b);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.hero-art:before{content:"";position:absolute;width:66%;height:84%;background:linear-gradient(135deg,#f8eee8,#b88f7d);clip-path:polygon(37% 0,63% 0,70% 14%,100% 100%,0 100%,30% 14%);filter:drop-shadow(0 18px 16px #61483d44)}
+.hero-art:after{content:"𝓐";font-family:"Brush Script MT","Segoe Script",cursive;font-size:75px;color:#fff8f1;position:absolute;bottom:22px;right:27px}
+.art-note{position:absolute;top:24px;left:24px;font-family:Georgia,serif;font-style:italic;color:#765a4e;font-size:17px}
+section{padding:70px 0}.section-top{text-align:center;margin-bottom:34px}.section-top .kicker{margin-bottom:10px}.section-top h2{font:400 38px Georgia,serif;margin:0}.section-top p{color:var(--muted);font-size:13px;line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);padding:12px}
+.card-art{height:250px;display:flex;align-items:center;justify-content:center;font-size:70px;background:linear-gradient(145deg,#f0e2db,#d9beb1)}
+.card:nth-child(2) .card-art{background:linear-gradient(145deg,#e7d8c8,#bda28e)}
+.card:nth-child(3) .card-art{background:linear-gradient(145deg,#eadfe0,#c7aab0)}
+.card h3{font:400 21px Georgia,serif;margin:15px 5px 5px}.card p{font-size:11px;color:var(--muted);margin:0 5px 8px;line-height:1.6}
+.about{background:#eee2dc}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:center}
+.about-mark{height:300px;background:#d9c1b6;display:grid;place-items:center;font:italic 95px "Brush Script MT","Segoe Script",cursive;color:#fff8f2}
+.about h2{font:400 38px Georgia,serif;margin:8px 0 15px}.about p{font-size:13px;line-height:1.9;color:#78645b}
+.contact-box{max-width:650px;margin:auto;background:var(--paper);border:1px solid var(--line);padding:28px}
+label{display:block;font-size:11px;font-weight:bold;color:#765c52;margin:13px 0 6px}
+input,textarea{width:100%;padding:13px;border:1px solid var(--line);background:#fffdfa;font:13px Arial;color:var(--ink);border-radius:2px}
+textarea{min-height:100px;resize:vertical}
+.contact-box button{border:0;cursor:pointer}
+footer{background:#2b211f;color:#e8d8d0;text-align:center;padding:35px 20px}
+footer .logo{color:#f2dfd5;font-size:36px}footer p{font-size:10px;letter-spacing:1.5px;color:#c8b2a8}
+.notice{font-size:11px;color:#8c756c;margin-top:12px}
+@media(max-width:760px){.wrap{padding:0 18px}nav{display:none;position:absolute;top:75px;left:0;right:0;background:var(--cream);padding:20px;flex-direction:column;gap:18px;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.hero{grid-template-columns:1fr;gap:25px;padding-top:38px}.hero-art{height:340px}.cards{grid-template-columns:1fr}.card-art{height:220px}.about-grid{grid-template-columns:1fr;gap:25px}.about-mark{height:220px}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap" style="display:flex;align-items:center;justify-content:space-between;width:100%">
+<a class="logo" href="#home">𝓐𝓷𝓾</a>
+<nav id="nav"><a href="#home">HOME</a><a href="#collections">COLLECTIONS</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></nav>
+<button class="menu" aria-label="Open menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+</div></header>
+<main>
+<div class="wrap hero" id="home">
+<div><div class="kicker">A PERSONAL FASHION DESIGN HOUSE</div>
+<h1>Elegance in<br>every <em>detail.</em></h1>
+<p class="lead">Welcome to Anu — a creative space for original fashion ideas, beautiful silhouettes and designs made with imagination.</p>
+<a class="btn" href="#collections">EXPLORE DESIGNS</a><a class="btn light" href="#about">OUR STORY</a>
+</div>
+<div class="hero-art"><div class="art-note">The art of dressing beautifully</div></div>
+</div>
+<section id="collections"><div class="wrap">
+<div class="section-top"><div class="kicker">THE DESIGN JOURNAL</div><h2>Featured Collections</h2><p>A little inspiration from the Anu design studio.</p></div>
+<div class="cards">
+<article class="card"><div class="card-art">👗</div><h3>Elegant Dresses</h3><p>Thoughtful shapes, soft details and timeless inspiration.</p></article>
+<article class="card"><div class="card-art">🥻</div><h3>Traditional Wear</h3><p>Celebrating beautiful traditional styles and craftsmanship.</p></article>
+<article class="card"><div class="card-art">✨</div><h3>Occasion Looks</h3><p>Special designs for moments worth remembering.</p></article>
+</div>
+</div></section>
+<section class="about" id="about"><div class="wrap about-grid">
+<div class="about-mark">𝓐𝓷𝓾</div>
+<div><div class="kicker">A NOTE FROM THE STUDIO</div><h2>Creativity has no limits.</h2><p>Anu Fashion Studio is a place to collect ideas, explore personal style and celebrate the joy of designing. Every sketch is a new beginning, and every detail tells a story.</p><p>Our vision is simple: create with passion, stay curious and let your own style shine.</p></div>
+</div></section>
+<section id="contact"><div class="wrap">
+<div class="section-top"><div class="kicker">LET'S CONNECT</div><h2>Contact the Studio</h2><p>Have a design idea or collaboration in mind? Send a message.</p></div>
+<form class="contact-box" onsubmit="event.preventDefault();alert('Thank you! This demo contact form is not connected to email yet. Add your email or WhatsApp details before publishing.');">
+<label for="visitor">YOUR NAME</label><input id="visitor" required placeholder="Enter your name">
+<label for="email">EMAIL ADDRESS</label><input id="email" type="email" required placeholder="you@example.com">
+<label for="message">YOUR MESSAGE</label><textarea id="message" required placeholder="Tell us about your idea..."></textarea>
+<button class="btn" type="submit">SEND MESSAGE</button>
+<p class="notice">Demo form: connect an email service or WhatsApp before using this as a live business contact form.</p>
+</form>
+</div></section>
+</main>
+<footer><div class="logo">𝓐𝓷𝓾</div><p>FASHION DESIGN STUDIO · CREATE WITH LOVE</p><small>© <span id="year"></span> Anu. All rights reserved.</small></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));</script>
+</body></html>
